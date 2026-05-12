@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M54,54m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"/>
+    
+    <!-- Engine X symbol - stylized gear/engine -->
+    <path
+        android:fillColor="#0066CC"
+        android:pathData="M54,24 L60,30 L66,24 L72,30 L78,24 L78,36 L84,42 L78,48 L78,60 L84,66 L78,72 L78,84 L72,78 L66,84 L60,78 L54,84 L48,78 L42,84 L36,78 L30,84 L30,72 L24,66 L30,60 L30,48 L24,42 L30,36 L30,24 L36,30 L42,24 L48,30 Z"/>
+    
+    <!-- Inner circle -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,36m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"/>
+    
+    <!-- Center dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,42m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    
+    <!-- Tech lines -->
+    <path
+        android:strokeColor="#00CCFF"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M30,54 L42,54 M66,54 L78,54 M54,30 L54,42 M54,66 L54,78"/>
+    
+</vector>
